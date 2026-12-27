@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26">
+<title>🐍</title>
+<defs><linearGradient id="h" x2=".65" y2="1"><stop stop-color="#a0f5cc"/><stop offset="1" stop-color="#68ccdf"/></linearGradient></defs>
+<rect x=".45" y=".45" width="25.1" height="25.1" rx="7" stroke="#5c5b87" stroke-opacity=".72" fill="#1b203c"/>
+<g transform="translate(3.4 3.4) scale(.8)" fill="none" stroke="url(#h)" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h13a3 3 0 0 0 0-6H7a3 3 0 0 1 0-6h7"/><rect x="13" y="3.5" width="7" height="5" rx="2.4"/><path d="M18 6h.2M20 6h2.5"/></g></svg>
